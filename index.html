@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Coffee website</title>
+</head>
+<body>
+    <div class="navbar">
+        <div class="logo">
+            <img src="images/logo.png">
+        </div>
+        <ul class="navlist">
+            <li ><a href="#">Home</a></li>
+              <li ><a href="#">Menu</a></li>
+                <li ><a href="#">Services</a></li>
+                  <li ><a href="#">Product</a></li>
+                    <li ><a href="#">Contact</a></li>
+                    <li class="sidebar"></li>
+        </ul>
+    </div>
+    <section class="hero">
+        <div class=" hero-split left">
+            <div class="content">
+                <h1>Coffee Time</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. At impedit inventore, esse ipsa repellendus consequuntur, temporibus reiciendis iure enim ipsum iusto beatae dolor, architecto ea aspernatur non tenetur eos mollitia.</p>
+                <button>Catalog</button>
+            </div>
+        </div>
+        <div class="middle">
+            <div class="circle"></div>
+            <div class="circle"></div>
+            <div class="circle"></div>
+        </div>
+        <div class=" hero-split right">
+            <img src="images/coffee split.png">
+        </div>
+    </section>
+
+    <section class="menu-section">
+    <h1 class="section-title">☕ Our Coffee Menu</h1>
+    
+    <div class="menu-tabs">
+      <button class="tab-btn active" data-category="espresso">Espresso Based</button>
+      <button class="tab-btn" data-category="cold">Cold Coffee</button>
+      <button class="tab-btn" data-category="special">Specialty</button>
+      <button class="tab-btn" data-category="noncoffee">Non-Coffee</button>
+    </div>
+
+    <div class="menu-items" id="menuItems">
+      <!-- JavaScript will load items here -->
+    </div>
+  </section>
+
+
+  <section class="services-section">
+  <h2 class="section-title">💼 Our Services</h2>
+  <div class="services-grid">
+    <div class="service-box">
+      <h3>☕ Freshly Brewed Coffee</h3>
+      <p>Served hot with handpicked beans, roasted daily.</p>
+    </div>
+    <div class="service-box">
+      <h3>🚚 Home Delivery</h3>
+      <p>Get your favorite coffee delivered fast & fresh.</p>
+    </div>
+    <div class="service-box">
+      <h3>🎉 Event Catering</h3>
+      <p>We cater coffee bars for offices, events, and more.</p>
+    </div>
+    <div class="service-box  boxss">
+      <h3>🪑 Cozy Seating</h3>
+      <p>Relax in our comfy seating with cozy ambience.</p>
+    </div>
+    <div class="service-box">
+      <h3>🌐 Free Wi-Fi</h3>
+      <p>Enjoy free internet while sipping your coffee.</p>
+    </div>
+    <div class="service-box">
+      <h3>🧁 Fresh Bakery Items</h3>
+      <p>Cookies, cakes & muffins baked fresh daily.</p>
+    </div>
+  </div>
+</section>
+<section class="product-section">
+  <h2 class="section-title">🛍️ Our Coffee Products</h2>
+  <div class="product-grid">
+    <div class="product-card">
+      <img src="./images/arabica.webp">
+      <h3>Arabica Beans</h3>
+      <p>Premium quality Arabica beans with rich aroma.</p>
+      <span>₹499</span>
+    </div>
+    <div class="product-card">
+      <img src="images/ClassicPackof.webp" alt="Cold Brew Bottle">
+      <h3>Cold Brew Bottle</h3>
+      <p>Chilled, slow-brewed, ready-to-drink cold coffee.</p>
+      <span>₹199</span>
+    </div>
+    <div class="product-card">
+      <img src="images/coffee mug.webp" alt="Coffee Mug">
+      <h3>Custom Mug</h3>
+      <p>Eco-friendly ceramic mug with our logo print.</p>
+      <span>₹299</span>
+    </div>
+    <div class="product-card">
+      <img src="images/coffee gift.jpg" alt="Gift Box">
+      <h3>Gift Box</h3>
+      <p>Perfect gift set with assorted coffee blends.</p>
+      <span>₹799</span>
+    </div>
+  </div>
+</section>
+<section class="contact-section" id="contact">
+  <div class="contact-container">
+    <div class="contact-info">
+      <h2 class="contact-title">📞 Get in Touch</h2>
+      <p>We'd love to hear from you! Whether you have a question, feedback, or want to collaborate — drop us a message.</p>
+      <div class="info-box">
+        <h4>📍 Address:</h4>
+        <p>Sector 75, Noida, Uttar Pradesh</p>
+      </div>
+      <div class="info-box">
+        <h4>📧 Email:</h4>
+        <p>shivanik9595@gmail.com</p>
+      </div>
+      <div class="info-box">
+        <h4>📞 Phone:</h4>
+        <p>+91 6395723725</p>
+      </div>
+    </div>
+
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+
+  <div class="map-placeholder">
+    <iframe
+      src="https://maps.google.com/maps?q=Sector%2075%20Noida&t=&z=13&ie=UTF8&iwloc=&output=embed"
+      frameborder="0"
+      allowfullscreen
+      loading="lazy"
+    ></iframe>
+  </div>
+</section>
+<footer class="coffee-footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <h2>CoffeeTime ☕</h2>
+      <p>Bringing rich flavors and comforting brews to your cup daily. Visit us or order online.</p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#home">🏠 Home</a></li>
+        <li><a href="#menu">📋 Menu</a></li>
+        <li><a href="#services">🛎️ Services</a></li>
+        <li><a href="#contact">📞 Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Contact</h3>
+      <p>📍 Sector 75, Noida</p>
+      <p>📧 support@coffeetime.com</p>
+      <p>📞 +91 98765 43210</p>
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 CoffeeTime. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
